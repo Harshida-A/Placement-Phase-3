@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<ahtml lang="en"> 
+    <title>Task Manager</title>
+    <body>
+        <div id="calc" align="center">
+        <h1 font="Arial">To do List</h1>
+        </div>
+        <form id="taskForm" align="center">
+            <input type="text" id="taskInput" placeholder="Enter a task" required>
+            <button type="submit">Add Task</button>
+        </form>
+        <ul id="taskList" align="center"></ul>  
+<script>
+    document.getElementById("taskForm").addEventListener("submit", function(event) {
+        event.preventDefault();
+        const taskInput = document.getElementById("taskInput");
+        const task = taskInput.value.trim();
+        if (task !== "") {
+            const taskList = document.getElementById("taskList");
+            const listItem = document.createElement("li");
+            listItem.textContent = task;
+            taskList.appendChild(listItem);
+            taskInput.value = "";
+        }
+    }); 
+</script>
+        <p align="center">Add your tasks above and manage your to-do list efficiently!</p>
+    </body>         
+</html>
