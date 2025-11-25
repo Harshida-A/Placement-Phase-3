@@ -1,0 +1,52 @@
+.projects-container {
+  background: #fcfaee;
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.projects-list {
+  width: 100%;
+  max-width: 600px;
+}
+
+.project-card {
+  display: flex;
+  align-items: center;
+  background: #ede5c8;
+  border-radius: 16px;
+  padding: 1rem;
+  margin-bottom: 18px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.project-card:hover {
+  transform: scale(1.02);
+}
+
+.project-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: #91af4f;
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-right: 1.5rem;
+  flex-shrink: 0;
+}
+
+.project-title {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.project-desc {
+  color: #666;
+}
